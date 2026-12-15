@@ -1,0 +1,8 @@
+file,url,retrieved,sha256,bytes
+gpr/gpr_vintages_2025.tar.xz,https://raw.githubusercontent.com/iacoviel/iacoviel.github.io/master/gpr_archive_files/gpr_vintages_2025.tar.xz,2026-12-14T02:42:49.439310+00:00,c2bd095af32100b3a1e60260ea8039178b419b2118bf64edceec36c83fda2590,2775180
+exchange_rates/WS_XRU_csv_col.zip,https://data.bis.org/static/bulk/WS_XRU_csv_col.zip,2026-12-14T02:42:59.758180+00:00,aed3a7f7cec8ee14b2157357cfd365abcb869b495f378d055f21b0ec34d8a678,4883488
+vix/VIXCLS.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-12-14T02:42:56.905420+00:00,5410fe41200f1e95dbdf871ac74ea311220a30fa78821837257399fca19aa55a,162292
+policy_rates/WS_CBPOL_csv_col.zip,https://data.bis.org/static/bulk/WS_CBPOL_csv_col.zip,2026-12-14T02:42:51.163771+00:00,1fcd1b5b936518bbe9b679d23c811a858b6b5e2c406c692d9407e0bb6b629a4d,284938
+policy_rates/MFS_IR.csv,https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_IR/~/AUS+CAN+CHE+DNK+DEU+GBR+JPN+NOR+NZL+SWE+BRA+CHL+COL+ISR+KOR+MEX+PHL+POL+ZAF+THA+USA.MFS166_RT_PT_A_PT.M,2026-12-14T02:43:31.553792+00:00,ebf96b2bcc63969486b1adddd02bf93bf692d2e86e7e84e84e33cc16eeae1f82,667349
+cpi/CPI.csv,https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/~/AUS+CAN+CHE+DNK+DEU+GBR+JPN+NOR+NZL+SWE+BRA+CHL+COL+ISR+KOR+MEX+PHL+POL+ZAF+THA.CPI._T.IX.M,2026-12-14T02:43:31.602946+00:00,c6cd59f5f9ba0563ff4d7a113b1faaf4e834db22fe5b623de5bcedff43a3c747,1516712
+industrial_production/PI.csv,https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/PI/~/AUS+CAN+CHE+DNK+DEU+GBR+JPN+NOR+NZL+SWE+BRA+CHL+COL+ISR+KOR+MEX+PHL+POL+ZAF+THA.IND.SA_IX.M,2026-12-14T02:43:31.569532+00:00,874c1f7c257e1d768dac9eb8ad5d918522c18a90d7b138e97e32f482225c0a31,791233

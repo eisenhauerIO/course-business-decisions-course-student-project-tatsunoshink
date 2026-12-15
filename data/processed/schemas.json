@@ -1,0 +1,512 @@
+{
+  "data_gpr_export_202503.xls": {
+    "rows": 1502,
+    "columns": 115,
+    "fields": [
+      "month",
+      "GPR",
+      "GPRT",
+      "GPRA",
+      "GPRH",
+      "GPRHT",
+      "GPRHA",
+      "SHARE_GPR",
+      "N10",
+      "SHARE_GPRH",
+      "N3H",
+      "GPRH_NOEW",
+      "GPR_NOEW",
+      "GPRH_AND",
+      "GPR_AND",
+      "GPRH_BASIC",
+      "GPR_BASIC",
+      "SHAREH_CAT_1",
+      "SHAREH_CAT_2",
+      "SHAREH_CAT_3",
+      "SHAREH_CAT_4",
+      "SHAREH_CAT_5",
+      "SHAREH_CAT_6",
+      "SHAREH_CAT_7",
+      "SHAREH_CAT_8",
+      "GPRC_ARG",
+      "GPRC_AUS",
+      "GPRC_BEL",
+      "GPRC_BRA",
+      "GPRC_CAN",
+      "GPRC_CHE",
+      "GPRC_CHL",
+      "GPRC_CHN",
+      "GPRC_COL",
+      "GPRC_DEU",
+      "GPRC_DNK",
+      "GPRC_EGY",
+      "GPRC_ESP",
+      "GPRC_FIN",
+      "GPRC_FRA",
+      "GPRC_GBR",
+      "GPRC_HKG",
+      "GPRC_HUN",
+      "GPRC_IDN",
+      "GPRC_IND",
+      "GPRC_ISR",
+      "GPRC_ITA",
+      "GPRC_JPN",
+      "GPRC_KOR",
+      "GPRC_MEX",
+      "GPRC_MYS",
+      "GPRC_NLD",
+      "GPRC_NOR",
+      "GPRC_PER",
+      "GPRC_PHL",
+      "GPRC_POL",
+      "GPRC_PRT",
+      "GPRC_RUS",
+      "GPRC_SAU",
+      "GPRC_SWE",
+      "GPRC_THA",
+      "GPRC_TUN",
+      "GPRC_TUR",
+      "GPRC_TWN",
+      "GPRC_UKR",
+      "GPRC_USA",
+      "GPRC_VEN",
+      "GPRC_VNM",
+      "GPRC_ZAF",
+      "GPRHC_ARG",
+      "GPRHC_AUS",
+      "GPRHC_BEL",
+      "GPRHC_BRA",
+      "GPRHC_CAN",
+      "GPRHC_CHE",
+      "GPRHC_CHL",
+      "GPRHC_CHN",
+      "GPRHC_COL",
+      "GPRHC_DEU",
+      "GPRHC_DNK",
+      "GPRHC_EGY",
+      "GPRHC_ESP",
+      "GPRHC_FIN",
+      "GPRHC_FRA",
+      "GPRHC_GBR",
+      "GPRHC_HKG",
+      "GPRHC_HUN",
+      "GPRHC_IDN",
+      "GPRHC_IND",
+      "GPRHC_ISR",
+      "GPRHC_ITA",
+      "GPRHC_JPN",
+      "GPRHC_KOR",
+      "GPRHC_MEX",
+      "GPRHC_MYS",
+      "GPRHC_NLD",
+      "GPRHC_NOR",
+      "GPRHC_PER",
+      "GPRHC_PHL",
+      "GPRHC_POL",
+      "GPRHC_PRT",
+      "GPRHC_RUS",
+      "GPRHC_SAU",
+      "GPRHC_SWE",
+      "GPRHC_THA",
+      "GPRHC_TUN",
+      "GPRHC_TUR",
+      "GPRHC_TWN",
+      "GPRHC_UKR",
+      "GPRHC_USA",
+      "GPRHC_VEN",
+      "GPRHC_VNM",
+      "GPRHC_ZAF",
+      "var_name",
+      "var_label"
+    ]
+  },
+  "data_gpr_export_202507.xls": {
+    "rows": 1506,
+    "columns": 115,
+    "fields": [
+      "month",
+      "GPR",
+      "GPRT",
+      "GPRA",
+      "GPRH",
+      "GPRHT",
+      "GPRHA",
+      "SHARE_GPR",
+      "N10",
+      "SHARE_GPRH",
+      "N3H",
+      "GPRH_NOEW",
+      "GPR_NOEW",
+      "GPRH_AND",
+      "GPR_AND",
+      "GPRH_BASIC",
+      "GPR_BASIC",
+      "SHAREH_CAT_1",
+      "SHAREH_CAT_2",
+      "SHAREH_CAT_3",
+      "SHAREH_CAT_4",
+      "SHAREH_CAT_5",
+      "SHAREH_CAT_6",
+      "SHAREH_CAT_7",
+      "SHAREH_CAT_8",
+      "GPRC_ARG",
+      "GPRC_AUS",
+      "GPRC_BEL",
+      "GPRC_BRA",
+      "GPRC_CAN",
+      "GPRC_CHE",
+      "GPRC_CHL",
+      "GPRC_CHN",
+      "GPRC_COL",
+      "GPRC_DEU",
+      "GPRC_DNK",
+      "GPRC_EGY",
+      "GPRC_ESP",
+      "GPRC_FIN",
+      "GPRC_FRA",
+      "GPRC_GBR",
+      "GPRC_HKG",
+      "GPRC_HUN",
+      "GPRC_IDN",
+      "GPRC_IND",
+      "GPRC_ISR",
+      "GPRC_ITA",
+      "GPRC_JPN",
+      "GPRC_KOR",
+      "GPRC_MEX",
+      "GPRC_MYS",
+      "GPRC_NLD",
+      "GPRC_NOR",
+      "GPRC_PER",
+      "GPRC_PHL",
+      "GPRC_POL",
+      "GPRC_PRT",
+      "GPRC_RUS",
+      "GPRC_SAU",
+      "GPRC_SWE",
+      "GPRC_THA",
+      "GPRC_TUN",
+      "GPRC_TUR",
+      "GPRC_TWN",
+      "GPRC_UKR",
+      "GPRC_USA",
+      "GPRC_VEN",
+      "GPRC_VNM",
+      "GPRC_ZAF",
+      "GPRHC_ARG",
+      "GPRHC_AUS",
+      "GPRHC_BEL",
+      "GPRHC_BRA",
+      "GPRHC_CAN",
+      "GPRHC_CHE",
+      "GPRHC_CHL",
+      "GPRHC_CHN",
+      "GPRHC_COL",
+      "GPRHC_DEU",
+      "GPRHC_DNK",
+      "GPRHC_EGY",
+      "GPRHC_ESP",
+      "GPRHC_FIN",
+      "GPRHC_FRA",
+      "GPRHC_GBR",
+      "GPRHC_HKG",
+      "GPRHC_HUN",
+      "GPRHC_IDN",
+      "GPRHC_IND",
+      "GPRHC_ISR",
+      "GPRHC_ITA",
+      "GPRHC_JPN",
+      "GPRHC_KOR",
+      "GPRHC_MEX",
+      "GPRHC_MYS",
+      "GPRHC_NLD",
+      "GPRHC_NOR",
+      "GPRHC_PER",
+      "GPRHC_PHL",
+      "GPRHC_POL",
+      "GPRHC_PRT",
+      "GPRHC_RUS",
+      "GPRHC_SAU",
+      "GPRHC_SWE",
+      "GPRHC_THA",
+      "GPRHC_TUN",
+      "GPRHC_TUR",
+      "GPRHC_TWN",
+      "GPRHC_UKR",
+      "GPRHC_USA",
+      "GPRHC_VEN",
+      "GPRHC_VNM",
+      "GPRHC_ZAF",
+      "var_name",
+      "var_label"
+    ]
+  },
+  "WS_XRU_csv_col.zip": {
+    "rows": 1234,
+    "columns": 33534,
+    "fields": [
+      "FREQ",
+      "Frequency",
+      "REF_AREA",
+      "Reference area",
+      "CURRENCY",
+      "Currency",
+      "COLLECTION",
+      "Collection",
+      "UNIT_MULT",
+      "Unit Multiplier",
+      "DECIMALS",
+      "Decimals",
+      "AVAILABILITY",
+      "Availability",
+      "TITLE",
+      "Series"
+    ],
+    "date_columns": 33518,
+    "monthly_columns": 2831,
+    "date_header": "Mixed frequencies after Series"
+  },
+  "WS_CBPOL_csv_col.zip": {
+    "rows": 98,
+    "columns": 30923,
+    "fields": [
+      "FREQ",
+      "Frequency",
+      "REF_AREA",
+      "Reference area",
+      "TIME_FORMAT",
+      "Time Format",
+      "COMPILATION",
+      "DECIMALS",
+      "Decimals",
+      "SOURCE_REF",
+      "SUPP_INFO_BREAKS",
+      "TITLE",
+      "Series"
+    ],
+    "date_columns": 30910,
+    "monthly_columns": 983,
+    "date_header": "Mixed frequencies after Series"
+  },
+  "VIXCLS.csv": {
+    "rows": 9638,
+    "columns": 2,
+    "fields": [
+      "observation_date",
+      "VIXCLS"
+    ]
+  },
+  "MFS_IR.csv": {
+    "rows": 7313,
+    "columns": 21,
+    "fields": [
+      "STRUCTURE[;]",
+      "STRUCTURE_ID",
+      "ACTION",
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE",
+      "SCALE",
+      "PRECISION",
+      "DECIMALS_DISPLAYED",
+      "INT_TTC",
+      "FI_MATURITY",
+      "CURRENCY",
+      "STATISTICAL_MEASURES",
+      "TRANSFORMATION",
+      "UNIT",
+      "DERIVATION_TYPE",
+      "OVERLAP",
+      "IFS_FLAG",
+      "STATUS"
+    ],
+    "reference_periods": {
+      "AU": [],
+      "CA": [],
+      "CH": [],
+      "DK": [],
+      "DE": [],
+      "GB": [],
+      "JP": [],
+      "NO": [],
+      "NZ": [],
+      "SE": [],
+      "BR": [],
+      "CL": [],
+      "CO": [],
+      "IL": [],
+      "KR": [],
+      "MX": [],
+      "PH": [],
+      "PL": [],
+      "ZA": [],
+      "TH": [],
+      "US": []
+    }
+  },
+  "PI.csv": {
+    "rows": 7399,
+    "columns": 21,
+    "fields": [
+      "STRUCTURE[;]",
+      "STRUCTURE_ID",
+      "ACTION",
+      "COUNTRY",
+      "PRODUCTION_INDEX",
+      "TYPE_OF_TRANSFORMATION",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE",
+      "SCALE",
+      "PRECISION",
+      "DECIMALS_DISPLAYED",
+      "INDEX_TYPE",
+      "S_ADJUSTMENT",
+      "TRANSFORMATION",
+      "UNIT",
+      "DERIVATION_TYPE",
+      "OVERLAP",
+      "IFS_FLAG",
+      "REFERENCE_PERIOD",
+      "STATUS"
+    ],
+    "reference_periods": {
+      "AU": [
+        "2010=100"
+      ],
+      "CA": [
+        "2010=100"
+      ],
+      "CH": [],
+      "DK": [
+        "2010=100"
+      ],
+      "DE": [
+        "2010=100"
+      ],
+      "GB": [
+        "2010=100"
+      ],
+      "JP": [
+        "2010=100"
+      ],
+      "NO": [
+        "2010=100"
+      ],
+      "NZ": [],
+      "SE": [
+        "2010=100"
+      ],
+      "BR": [
+        "2010=100"
+      ],
+      "CL": [],
+      "CO": [
+        "2010=100"
+      ],
+      "IL": [],
+      "KR": [
+        "2010=100"
+      ],
+      "MX": [
+        "2010=100"
+      ],
+      "PH": [],
+      "PL": [
+        "2010=100"
+      ],
+      "ZA": [],
+      "TH": []
+    }
+  },
+  "CPI.csv": {
+    "rows": 16221,
+    "columns": 22,
+    "fields": [
+      "STRUCTURE[;]",
+      "STRUCTURE_ID",
+      "ACTION",
+      "COUNTRY",
+      "INDEX_TYPE",
+      "COICOP_1999",
+      "TYPE_OF_TRANSFORMATION",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE",
+      "SCALE",
+      "PRECISION",
+      "DECIMALS_DISPLAYED",
+      "REPORTING_PERIOD_TYPE",
+      "TRANSFORMATION",
+      "UNIT",
+      "DERIVATION_TYPE",
+      "OVERLAP",
+      "REFERENCE_PERIOD",
+      "COMMON_REFERENCE_PERIOD",
+      "STATUS",
+      "IFS_FLAG"
+    ],
+    "reference_periods": {
+      "AU": [
+        "2025M9"
+      ],
+      "CA": [
+        "2014M12"
+      ],
+      "CH": [
+        "2025A"
+      ],
+      "DK": [
+        "2025A"
+      ],
+      "DE": [
+        "2020A"
+      ],
+      "GB": [
+        "2015A"
+      ],
+      "JP": [
+        "2020A"
+      ],
+      "NO": [
+        "2025A"
+      ],
+      "NZ": [],
+      "SE": [
+        "2020A"
+      ],
+      "BR": [
+        "1993M12"
+      ],
+      "CL": [
+        "2023A"
+      ],
+      "CO": [
+        "2018M12"
+      ],
+      "IL": [
+        "2024A"
+      ],
+      "KR": [
+        "2020A"
+      ],
+      "MX": [
+        "2018M07"
+      ],
+      "PH": [
+        "2018A"
+      ],
+      "PL": [
+        "2025M12"
+      ],
+      "ZA": [
+        "2024M12"
+      ],
+      "TH": [
+        "2023A"
+      ]
+    }
+  }
+}

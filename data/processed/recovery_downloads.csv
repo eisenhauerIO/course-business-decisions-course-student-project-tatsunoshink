@@ -1,0 +1,3 @@
+name,url,sha256,retrieved
+industrial_production/KEI.csv,"https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_KEI@DF_KEI,4.0/.M.PRVM.IX.BTE..?startPeriod=1985-01&endPeriod=2025-02&dimensionAtObservation=AllDimensions",caa150bb2bfef9612f85d9bc222b2ddb4ad4d66e7cda7339669bd83f952c625a,2026-12-14T06:13:16.915723+00:00
+cpi/648401.xlsx,https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/monthly-consumer-price-index-indicator/feb-2025/648401.xlsx,f5fa0581dcde6d187700a894d716c5f31ccff4f395fd6f31aaa71ea45d6baab5,2026-12-14T06:13:00.553983+00:00
