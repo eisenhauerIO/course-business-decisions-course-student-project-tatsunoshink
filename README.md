@@ -2,6 +2,7 @@
 
 *A Replication and Robustness Analysis of Cross-Country Evidence*
 
+By Tatsunoshin Kobayashi
 ## Project Overview and Research Questions
 
 How do currencies respond to rising geopolitical risk (GPR)? This [ECON 481 project](project.ipynb) asks whether public data reproduce Figure 3 of Kodua, Toraman and Zheng (2025) for advanced (G10) and emerging (EM10) economies. How much do the results depend on which countries enter the sample and how high risk is defined?
