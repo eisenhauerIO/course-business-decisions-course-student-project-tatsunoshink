@@ -19,13 +19,13 @@ The following results describe the high-risk regime.
 
 Monthly panel local projections estimate cumulative exchange rate changes over horizons of 0 to 12 months. Rates are local currency per US dollar, so positive values indicate depreciation. Country fixed effects account for persistent differences across economies. An interaction lets the GPR slope differ above the 90th percentile.
 
-All models include two lags of GPR and exchange rate changes. Full models add two lags each of VIX changes, changes in the domestic-US policy rate spread, inflation and industrial production growth. Inference uses Driscoll-Kraay standard errors. Country exclusions and matched samples are the main extensions. The threshold exercise extends the authors' own check in footnote 13.
+Baseline models include two lags of GPR and exchange rate changes. Full models add two lags each of VIX changes, changes in the domestic-US policy rate spread, inflation and industrial production growth. Inference uses Driscoll-Kraay standard errors. Country exclusions and matched samples are the main extensions. The threshold exercise extends the authors' own check in footnote 13.
 
 ## Data Sources
 
 The baseline uses Caldara and Iacoviello's March 2025 GPR vintage, BIS end-of-month exchange rates, Cboe VIX via FRED and IMF policy rates, CPI and industrial production. The alternative uses BIS policy rates, OECD production where available and Australia's ABS monthly CPI indicator.
 
-Follow the [provider terms and citation requirements](docs/data_sources.md). Cite each provider and record download dates. Retrieve VIXCLS directly from FRED under Cboe's terms. Obtain permission before redistributing it. No permission to redistribute raw GPR files is assumed.
+See [data sources and access conditions](docs/data_sources.md) for series identifiers, coverage and redistribution limits.
 
 ## Notebook Structure
 
@@ -39,58 +39,28 @@ Sections 1-4 introduce the paper, data and methods. Sections 5-6 present the rep
 | [scripts/](scripts/) and [tests/](tests/) | Data preparation, estimation, figures and numerical checks |
 | [data/processed/](data/processed/) | Download manifests, [coverage](data/processed/coverage.csv) and summaries |
 | [Preliminary results](outputs/preliminary/README.md) and [robustness results](outputs/robustness/README.md) | Model comparisons, estimates, sample records and figures |
-| [docs/](docs/) and [references/](references/) | [Methods](docs/methodology.md), [findings](docs/robustness.md), [identification](docs/identification.md) and manuscript details |
+| [docs/](docs/) and [references/](references/) | [Methods](docs/methodology.md), [robustness checks](docs/robustness.md) and manuscript details |
 
-## Installation and Notebook Execution
+## Installation and Usage
 
-From the repository root, use Micromamba with [environment.yml](environment.yml). Local testing used Python 3.12.
+From the repository root, run
 
 ```sh
 micromamba create -y -f environment.yml
 micromamba activate projects-student-template
-python -m pytest --nbmake project.ipynb
+jupyter lab
 ```
 
-Alternatively, run `jupyter lab` and open the notebook. **The default (`RUN_FULL_REPLICATION = False`) uses saved results.** It checks contrasts, computes sensitivity measures and redraws the main response figure offline. The [GitHub Actions workflow](.github/workflows/run-notebook.yml) runs Ruff and nbmake without refitting regressions.
+Open `project.ipynb` and run all cells. The default (`RUN_FULL_REPLICATION = False`) uses saved results offline without refitting regressions.
 
 ## Full Empirical Reproduction
 
-Use a separate fresh checkout because rebuilding overwrites results. Save the [original](data/processed/downloads.csv) and [recovery](data/processed/recovery_downloads.csv) manifests first. Initial downloads require internet access. Reruns reuse files with matching checksums.
-
-Set `RUN_FULL_REPLICATION = True` in the notebook, restart the kernel and run all cells. Allow several minutes for 1,170 robustness fits and verification. Avoid short cell timeouts. Section 4 also offers a single-horizon example once the panel exists.
-
-<details>
-<summary>Command-line alternative and validation checks</summary>
-
-Keep the default notebook setting and run these commands in order.
-
-```sh
-python scripts/download.py
-python scripts/availability.py
-python scripts/report.py
-python scripts/recovery.py
-python scripts/estimate.py
-python scripts/verify.py
-python scripts/robust.py
-python scripts/robust_tables.py
-python scripts/robust_plots.py
-python scripts/check_robust.py
-python -m pytest tests -q
-ruff check .
-ruff format --check .
-python -m pytest --nbmake project.ipynb
-```
-
-</details>
-
-Compare new hashes with the saved manifests. Recheck the numerical discussion if data or coverage change. Git excludes raw downloads (`data/raw/`), the local panel (`data/processed/monthly_panel.csv`), research PDFs and virtual environments.
+In a fresh checkout, set `RUN_FULL_REPLICATION = True`, restart the kernel and run all cells. This downloads missing data and overwrites generated results. See the [reproduction guide](docs/methodology.md#reproducing-the-results) for commands and verification.
 
 ## Limitations
 
-The authors' exact estimation rows, data vintage and commercial supplements were unavailable. Missing observations remain missing, so some countries drop out entirely. Provider revisions, rate limits, availability and unpinned dependencies can affect reproduction. The estimates describe dynamic conditional associations and cannot establish causal effects.
+The authors' exact estimation rows, data vintage and commercial supplements were unavailable. Missing observations remain missing, so some countries drop out entirely. The estimates describe dynamic conditional associations and cannot establish causal effects.
 
 ## References and Acknowledgments
 
 Kodua, N., S. Y. Toraman and J. Zheng (2025). *[Exchange Rate Responses to Geopolitical Risk and Trade Policy Uncertainty: Cross-Country Evidence](references/README.md).* July 31 working paper.
-
-The [data guide](docs/data_sources.md) credits the providers and documents series definitions and reuse conditions.
