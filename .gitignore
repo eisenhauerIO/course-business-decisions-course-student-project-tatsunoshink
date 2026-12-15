@@ -11,7 +11,16 @@ __pycache__/
 
 # Environment
 .env
+/debug.log
+/project.html
+.env.*
+*.pem
+*.key
 .venv/
+/data/raw/
+/data/processed/monthly_panel.csv
+/references/*.[pP][dD][fF]
+/references/**/*.[pP][dD][fF]
 env/
 venv/
 
@@ -29,3 +38,9 @@ Thumbs.db
 dist/
 build/
 *.egg-info/
+
+# Local project instructions and duplicate figure exports
+/AGENTS.md
+/outputs/robustness/*.png
+!/outputs/robustness/loo_Alt.png
+!/outputs/robustness/sources.png

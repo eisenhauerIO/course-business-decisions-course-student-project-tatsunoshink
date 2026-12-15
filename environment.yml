@@ -3,7 +3,7 @@ channels:
   - conda-forge
   - defaults
 dependencies:
-  # Core scientific packages (pinned to major.minor)
+  # Core scientific packages
   - python>=3.11,<3.14
   - numpy>=2.0
   - pandas>=2.0
@@ -11,6 +11,10 @@ dependencies:
   - seaborn>=0.13
   - scipy>=1.14
   - statsmodels>=0.14
+  - linearmodels
+  - openpyxl
+  - xlrd
+  - requests
   # Development tools
   - jupyterlab
   - ipykernel
